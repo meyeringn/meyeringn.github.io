@@ -157,6 +157,43 @@ h1 {
   font-weight: 500;
 }
 
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.header-text { flex: 1; min-width: 0; }
+.headshot {
+  flex-shrink: 0;
+  width: 176px;
+  height: 176px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border-hi);
+}
+
+/* ── IN THE ROOM (photos) ── */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.photo-grid figure { margin: 0; }
+.photo-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.photo-grid figcaption {
+  margin-top: 10px;
+  font-size: .88rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+}
+
 .header-links {
   display: flex;
   gap: 12px;
@@ -225,6 +262,8 @@ h1 {
   color: var(--text-dim);
   margin-bottom: 32px;
 }
+
+h2.section-label { font-weight: 400; margin-top: 0; }
 
 .section-label::after {
   content: '';
@@ -493,10 +532,14 @@ footer {
 .civic-row:nth-child(3) { animation-delay: .15s; }
 .civic-row:nth-child(4) { animation-delay: .20s; }
 .civic-row:nth-child(5) { animation-delay: .25s; }
+.civic-row:nth-child(n+6) { animation-delay: .30s; }
 
 /* ── RESPONSIVE ── */
 @media (max-width: 600px) {
   header { padding: 52px 0 44px; }
+  .header-inner { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .headshot { order: -1; width: 120px; height: 120px; }
+  .photo-grid { grid-template-columns: 1fr; }
   .civic-role { min-width: 130px; font-size: .62rem; }
   .card { padding: 20px 20px; }
   .civic-row { flex-direction: column; gap: 3px; }
@@ -520,6 +563,8 @@ footer {
 
   <!-- ── HEADER ── -->
   <header>
+   <div class="header-inner">
+    <div class="header-text">
     <p class="eyebrow">github.com/meyeringn</p>
     <h1>Nico Meyering</h1>
     <p class="tagline">Civic Tech Builder · Philadelphia, PA</p>
@@ -539,11 +584,14 @@ footer {
         Email
       </a>
     </div>
+    </div>
+    <img class="headshot" src="img/headshot.jpg" width="176" height="176" alt="Nico Meyering, with shoulder-length dark blonde hair and wire-rimmed glasses, smiles slightly in a black button-up shirt against a warm wood-paneled wall.">
+   </div>
   </header>
 
   <!-- ── ML PROJECTS ── -->
   <section class="section" aria-labelledby="ml-heading">
-    <p class="section-label" id="ml-heading">Machine Learning for Equity</p>
+    <h2 class="section-label" id="ml-heading">Machine Learning for Equity</h2>
     <div class="cards">
 
       <a class="card" href="https://github.com/meyeringn/sustainable-heat" target="_blank" rel="noopener" style="--card-accent: #5bbcb0;">
@@ -554,8 +602,8 @@ footer {
         <p class="card-desc">
           Assigns every US ZIP code a heat illness risk score before an extreme heat event peaks —
           so cities deploy cooling resources before hospitalizations pile up, not after.
-          The official 2023 US heat death count: 2,415. The estimated real count: ~11,000.
-          That gap is a policy failure. This is a proposal to close it.
+          An NPR and Boston University investigation (2026) estimates heat affects about 9,000 US deaths a year,
+          five times the official count. That gap is a policy failure. This is a proposal to close it.
         </p>
         <div class="card-tags">
           <span class="tag tag-teal">Climate Equity</span>
@@ -594,7 +642,7 @@ footer {
 
   <!-- ── VIBE CODING ── -->
   <section class="section" aria-labelledby="vibe-heading">
-    <p class="section-label" id="vibe-heading">Vibe Coding for Climate Justice</p>
+    <h2 class="section-label" id="vibe-heading">Vibe Coding for Climate Justice</h2>
     <p class="section-sublabel">
       No-cost, no-framework, no-barrier climate tools — built with AI assistance and open-source data.
       Every tool runs in the browser. No installs. No API keys. No budget required.
@@ -746,7 +794,7 @@ footer {
 
   <!-- ── DEMOCRACY & ACCESS ── -->
   <section class="section" aria-labelledby="democracy-heading">
-    <p class="section-label" id="democracy-heading">Democracy &amp; Access</p>
+    <h2 class="section-label" id="democracy-heading">Democracy &amp; Access</h2>
     <p class="section-sublabel">
       Same approach, aimed at civic participation: public data made plain, built for Disabled voters and residents first.
     </p>
@@ -874,9 +922,24 @@ footer {
     <p>"The needs of the many" is a starting point. I build for the ones the system forgot to count.</p>
   </div>
 
+  <!-- ── IN THE ROOM ── -->
+  <section class="section" aria-labelledby="room-heading">
+    <h2 class="section-label" id="room-heading">In the Room</h2>
+    <div class="photo-grid">
+      <figure>
+        <img src="img/tabling-una-gp.jpg" width="640" height="800" loading="lazy" alt="Nico, in a green cardigan and a light blue United Nations T-shirt, stands at a United Nations Association of Greater Philadelphia table draped with a UN flag and covered in flyers and buttons.">
+        <figcaption>Tabling for the United Nations Association of Greater Philadelphia.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/free-library.jpg" width="640" height="800" loading="lazy" alt="Nico, in an orange and green plaid shirt, holds up the book The Greater Philadelphia Region inside a Free Library of Philadelphia branch, in front of a bilingual board that reads Share your dreams for Philadelphia, Comparta sus sueños para Filadelfia.">
+        <figcaption>At the Free Library, where a lot of my civic life starts.</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- ── CIVIC LEADERSHIP ── -->
   <section class="section pb-section" aria-labelledby="civic-heading">
-    <p class="section-label" id="civic-heading">Civic Leadership</p>
+    <h2 class="section-label" id="civic-heading">Civic Leadership</h2>
     <div class="civic-grid">
       <div class="civic-row">
         <span class="civic-role">Chairman</span>
@@ -897,6 +960,18 @@ footer {
       <div class="civic-row">
         <span class="civic-role">Trustee</span>
         <span class="civic-org">Awesome Foundation — Disability Chapter</span>
+      </div>
+      <div class="civic-row">
+        <span class="civic-role">Board Member</span>
+        <span class="civic-org">Keystone Progress Education Fund</span>
+      </div>
+      <div class="civic-row">
+        <span class="civic-role">Board Member</span>
+        <span class="civic-org">The Spruce Foundation</span>
+      </div>
+      <div class="civic-row">
+        <span class="civic-role">Board Member</span>
+        <span class="civic-org">United Nations Association of Greater Philadelphia</span>
       </div>
     </div>
   </section>
