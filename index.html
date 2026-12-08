@@ -552,9 +552,14 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+  .skip { position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: .7rem 1rem; border-radius: 8px;
+          background: #f5d28a; color: #111; font-weight: 700; text-decoration: none; }
+  .skip:focus { top: 1rem; }
+  main:focus { outline: none; }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the projects</a>
 
 <div class="glow-orb" aria-hidden="true"></div>
 <div class="glow-orb-2" aria-hidden="true"></div>
@@ -588,6 +593,8 @@ footer {
     <img class="headshot" src="img/headshot.jpg" width="176" height="176" alt="Nico Meyering, with shoulder-length dark blonde hair and wire-rimmed glasses, smiles slightly in a black button-up shirt against a warm wood-paneled wall.">
    </div>
   </header>
+
+  <main id="main" tabindex="-1">
 
   <!-- ── ML PROJECTS ── -->
   <section class="section" aria-labelledby="ml-heading">
@@ -1036,6 +1043,8 @@ footer {
   </section>
 
   <!-- ── FOOTER ── -->
+  </main>
+
   <footer>
     <div class="footer-left">
       Built by <span>Nico Meyering</span> · Philadelphia, PA ·
