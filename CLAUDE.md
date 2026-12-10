@@ -6,6 +6,7 @@ Nico Meyering's portfolio home page: one `index.html` that links to each live ci
 1. Add or remove its card in `index.html`.
 2. Add or remove its URL in `.github/a11y-urls.json`, so the weekly accessibility check covers it.
 3. Update the matching table in the profile README repo (`meyeringn/MEYERINGN`).
+4. Add or remove its demo clip in the "See Them in Action" section: the MP4 and a 540x960 poster go in `media/demos/`, with a written description of what the clip shows (the clips have no sound). Videos never autoplay.
 
 ## Check your work
 - `node .github/a11y-check.mjs` runs axe-core against every URL in `a11y-urls.json` (needs network and `npm install --no-save playwright@1 @axe-core/playwright@4`). The `accessibility-check` workflow runs it every Monday and on each push to `main`.

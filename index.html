@@ -194,6 +194,32 @@ h1 {
   color: var(--text-dim);
 }
 
+.demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 24px 18px;
+}
+.demo { margin: 0; }
+.demo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background: var(--surface);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.demo video:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.demo figcaption { margin-top: 10px; font-size: .92rem; line-height: 1.6; color: var(--text); }
+.demo-title { display: block; margin-bottom: 4px; font-size: .92rem; font-weight: 600; color: var(--text-hi); text-decoration: underline; text-decoration-color: var(--teal-dim); text-underline-offset: 3px; }
+.demo-title:hover { color: var(--teal); }
+.demo-more summary { cursor: pointer; color: var(--text-hi); font-size: .9rem; font-weight: 500; padding: 6px 0; min-height: 24px; }
+.demo-more summary::marker { color: var(--teal); }
+.demo-more summary:hover { color: var(--teal); }
+.demo-more summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 2px; }
+.demo-desc { margin: 6px 0 0; }
+.demo-title:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 2px; }
+
 .header-links {
   display: flex;
   gap: 12px;
@@ -540,6 +566,7 @@ footer {
   .header-inner { flex-direction: column; align-items: flex-start; gap: 24px; }
   .headshot { order: -1; width: 120px; height: 120px; }
   .photo-grid { grid-template-columns: 1fr; }
+  .demo-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 14px; }
   .civic-role { min-width: 130px; font-size: .62rem; }
   .card { padding: 20px 20px; }
   .civic-row { flex-direction: column; gap: 3px; }
@@ -1052,6 +1079,197 @@ footer {
   </section>
 
   <!-- ── QUOTE ── -->
+  <!-- ── DEMOS ── -->
+  <section class="section" aria-labelledby="demos-heading">
+    <h2 class="section-label" id="demos-heading">See Them in Action</h2>
+    <p class="section-sublabel">
+      A short, silent clip of each live tool, filmed on a phone-sized screen. Nothing plays until you press play.
+      Each one has a written description, and its title opens the tool.
+    </p>
+    <div class="demo-grid">
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/transit-carbon-calculator.jpg" aria-label="Transit Carbon Calculator demo, 22 seconds, no sound" aria-describedby="demo-transit-carbon-calculator">
+          <source src="media/demos/transit-carbon-calculator.mp4" type="video/mp4">
+          <a href="media/demos/transit-carbon-calculator.mp4">Download the Transit Carbon Calculator demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/transit-carbon-calculator/">Transit Carbon Calculator</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-transit-carbon-calculator">Opens with: How much CO₂ are you actually saving by taking the bus? Then shows the live site: Built for Pennsylvania riders; Tell it how you ride; See what your ride saves. Ends with the address and “Free. No account. Nothing you type leaves your browser.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/elevator-watch.jpg" aria-label="Elevator Watch demo, 22 seconds, no sound" aria-describedby="demo-elevator-watch">
+          <source src="media/demos/elevator-watch.mp4" type="video/mp4">
+          <a href="media/demos/elevator-watch.mp4">Download the Elevator Watch demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/uplift-transit/elevator-watch/">Elevator Watch</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-elevator-watch">Opens with: Which SEPTA elevators are out right now, and which keep breaking? Then shows the live site: What was out at the last check; Every outage, counted; The ones that keep failing. Ends with the address and “Free. English and Spanish. Updates on its own from SEPTA&#x27;s feed.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/canopy-watch.jpg" aria-label="CanopyWatch demo, 22 seconds, no sound" aria-describedby="demo-canopy-watch">
+          <source src="media/demos/canopy-watch.mp4" type="video/mp4">
+          <a href="media/demos/canopy-watch.mp4">Download the CanopyWatch demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/canopy-watch/">CanopyWatch</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-canopy-watch">Opens with: Tree canopy, heat and disability equity, neighborhood by neighborhood. Then shows the live site: 36 Philadelphia neighborhoods; Where the canopy gap is; Heat risk for Disabled residents. Ends with the address and “Free. No account.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/floodrisk-philly.jpg" aria-label="FloodRisk Philly demo, 22 seconds, no sound" aria-describedby="demo-floodrisk-philly">
+          <source src="media/demos/floodrisk-philly.mp4" type="video/mp4">
+          <a href="media/demos/floodrisk-philly.mp4">Download the FloodRisk Philly demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/floodrisk-philly/">FloodRisk Philly</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-floodrisk-philly">Opens with: Plain-language flood risk for Philadelphia renters. Then shows the live site: Start with an address; Three kinds of information, kept separate; Save these before you need them. Ends with the address and “Free. No account. English and Spanish.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/climate-refuge-philly.jpg" aria-label="ClimateRefuge Philly demo, 23 seconds, no sound" aria-describedby="demo-climate-refuge-philly">
+          <source src="media/demos/climate-refuge-philly.mp4" type="video/mp4">
+          <a href="media/demos/climate-refuge-philly.mp4">Download the ClimateRefuge Philly demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/climate-refuge-philly/">ClimateRefuge Philly</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-climate-refuge-philly">Opens with: Where can I go when it&#x27;s 98 degrees on the platform? Then shows the live site: Find a safer place to cool down; Filter by what you need; Access marked confirmed, reported or unknown. Ends with the address and “Free. No account. English and Spanish.” No sound, 23 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/philly-climate-story.jpg" aria-label="Philly Climate Story demo, 22 seconds, no sound" aria-describedby="demo-philly-climate-story">
+          <source src="media/demos/philly-climate-story.mp4" type="video/mp4">
+          <a href="media/demos/philly-climate-story.mp4">Download the Philly Climate Story demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/philly-climate-story/">Philly Climate Story</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-philly-climate-story">Opens with: Every block has a climate story. Then shows the live site: Heat, flooding and how you get around; Where the burdens overlap; Then tell City Council. Ends with the address and “Free. No AI. Nothing you type leaves your browser.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/climate-burden-index.jpg" aria-label="Climate Burden Index demo, 22 seconds, no sound" aria-describedby="demo-climate-burden-index">
+          <source src="media/demos/climate-burden-index.mp4" type="video/mp4">
+          <a href="media/demos/climate-burden-index.mp4">Download the Climate Burden Index demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/climate-burden-index/">Climate Burden Index</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-climate-burden-index">Opens with: One open score for climate vulnerability, tract by tract. Then shows the live site: Every Philadelphia census tract; Look up any ZIP code; Five tiers, in plain language. Ends with the address and “Free and open. Every score is reproducible.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/dcvi.jpg" aria-label="What a General Climate Index Misses demo, 23 seconds, no sound" aria-describedby="demo-dcvi">
+          <source src="media/demos/dcvi.mp4" type="video/mp4">
+          <a href="media/demos/dcvi.mp4">Download the What a General Climate Index Misses demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/dcvi/">What a General Climate Index Misses</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-dcvi">Opens with: Which Philadelphia neighborhoods does a general climate index miss? Then shows the live site: 15 tracts, 68,985 people; More Disabled residents, farther from help; Every tract, ranked on both indexes. Ends with the address and “Free. English and Spanish. Recalculated from both published datasets.” No sound, 23 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/climate-civic-advisor.jpg" aria-label="Climate Civic Advisor demo, 23 seconds, no sound" aria-describedby="demo-climate-civic-advisor">
+          <source src="media/demos/climate-civic-advisor.mp4" type="video/mp4">
+          <a href="media/demos/climate-civic-advisor.mp4">Download the Climate Civic Advisor demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/climate-civic-advisor/">Climate Civic Advisor</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-climate-civic-advisor">Opens with: Tell it what&#x27;s happening on your block. Get real, hand-checked next steps. Then shows the live site: Hand-checked Philadelphia resources; Describe what is happening; Get your line of next steps. Ends with the address and “Free. No AI. Nothing you type leaves the page.” No sound, 23 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/vitalgrid.jpg" aria-label="VitalGrid demo, 22 seconds, no sound" aria-describedby="demo-vitalgrid">
+          <source src="media/demos/vitalgrid.mp4" type="video/mp4">
+          <a href="media/demos/vitalgrid.mp4">Download the VitalGrid demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/vitalgrid/">VitalGrid</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-vitalgrid">Opens with: When the grid fails, who loses life support? Then shows the live site: Power is a medical need; Every Philadelphia ZIP code; What stops when the power stops. Ends with the address and “Free. Built on HHS emPOWER data. English and Spanish.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/philly-2050-scoreboard.jpg" aria-label="Philly 2050 Scoreboard demo, 22 seconds, no sound" aria-describedby="demo-philly-2050-scoreboard">
+          <source src="media/demos/philly-2050-scoreboard.mp4" type="video/mp4">
+          <a href="media/demos/philly-2050-scoreboard.mp4">Download the Philly 2050 Scoreboard demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/philly-2050-scoreboard/">Philly 2050 Scoreboard</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-philly-2050-scoreboard">Opens with: Is Philadelphia keeping its climate promises? Then shows the live site: Every climate goal the City set; The score, at a glance; The latest number and its source. Ends with the address and “Free. Nonpartisan. English and Spanish.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/ballotgap-phl.jpg" aria-label="BallotGap PHL demo, 22 seconds, no sound" aria-describedby="demo-ballotgap-phl">
+          <source src="media/demos/ballotgap-phl.mp4" type="video/mp4">
+          <a href="media/demos/ballotgap-phl.mp4">Download the BallotGap PHL demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/ballotgap-phl/">BallotGap PHL</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-ballotgap-phl">Opens with: Where do I vote? Then shows the live site: Polling place access, plain and public; Citywide accessibility at a glance; Explore every polling place. Ends with the address and “Free. No account. English and Spanish.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/ballot-route-PA.jpg" aria-label="Ballot Route PA demo, 22 seconds, no sound" aria-describedby="demo-ballot-route-PA">
+          <source src="media/demos/ballot-route-PA.mp4" type="video/mp4">
+          <a href="media/demos/ballot-route-PA.mp4">Download the Ballot Route PA demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/ballot-route-PA/">Ballot Route PA</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-ballot-route-PA">Opens with: Six plain questions. One route to the ballot. Then shows the live site: A voting plan for Disabled Pennsylvanians; Every deadline, with its source; Know all your options. Ends with the address and “Free. No account. Every deadline links to its source.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/open-door-index.jpg" aria-label="Open Door Index demo, 22 seconds, no sound" aria-describedby="demo-open-door-index">
+          <source src="media/demos/open-door-index.mp4" type="video/mp4">
+          <a href="media/demos/open-door-index.mp4">Download the Open Door Index demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/open-door-index/">Open Door Index</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-open-door-index">Opens with: Can every Philadelphian get in the room? Then shows the live site: Public meetings, scored on access; What the records show; Every body, every practice, sourced. Ends with the address and “Free and nonpartisan. Every finding is sourced and dated.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/gateway-atlas.jpg" aria-label="Gateway Atlas demo, 22 seconds, no sound" aria-describedby="demo-gateway-atlas">
+          <source src="media/demos/gateway-atlas.mp4" type="video/mp4">
+          <a href="media/demos/gateway-atlas.mp4">Download the Gateway Atlas demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/gateway-atlas/">Gateway Atlas</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-gateway-atlas">Opens with: Philadelphia&#x27;s eleven sister cities, painted in watercolor. Then shows the live site: Eleven sister cities; The story of each bond; Welcoming every delegate. Ends with the address and “Free. Built for the World Affairs Council of Philadelphia.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/plainspeak-policy-explainer.jpg" aria-label="PlainSpeak demo, 23 seconds, no sound" aria-describedby="demo-plainspeak-policy-explainer">
+          <source src="media/demos/plainspeak-policy-explainer.mp4" type="video/mp4">
+          <a href="media/demos/plainspeak-policy-explainer.mp4">Download the PlainSpeak demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/plainspeak-policy-explainer/">PlainSpeak</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-plainspeak-policy-explainer">Opens with: Government can&#x27;t be accessible if people can&#x27;t understand what it writes. Then shows the live site: Paste any policy text; See the reading level drop; Every change, marked. Ends with the address and “Free. No AI. Nothing leaves your browser.” No sound, 23 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/sim-philly-2000.jpg" aria-label="SimPhilly 2000 demo, 22 seconds, no sound" aria-describedby="demo-sim-philly-2000">
+          <source src="media/demos/sim-philly-2000.mp4" type="video/mp4">
+          <a href="media/demos/sim-philly-2000.mp4">Download the SimPhilly 2000 demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/sim-philly-2000/">SimPhilly 2000</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-sim-philly-2000">Opens with: Play four fiscal years as Philadelphia&#x27;s mayor. Then shows the live site: A budget-literacy game; Choose your fiscal environment; Watch the city change. Ends with the address and “Free. Scenarios are fiction; facts are sourced.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+      <figure class="demo">
+        <video controls preload="none" playsinline width="540" height="960" poster="media/demos/chapter-compass.jpg" aria-label="Chapter Compass demo, 22 seconds, no sound" aria-describedby="demo-chapter-compass">
+          <source src="media/demos/chapter-compass.mp4" type="video/mp4">
+          <a href="media/demos/chapter-compass.mp4">Download the Chapter Compass demo (MP4)</a>
+        </video>
+        <figcaption>
+          <a class="demo-title" href="https://meyeringn.github.io/chapter-compass/">Chapter Compass</a>
+          <details class="demo-more"><summary>What the clip shows</summary><p class="demo-desc" id="demo-chapter-compass">Opens with: Plan a UNA-USA chapter year in all six UN languages. Then shows the live site: A planning toolkit for chapter leaders; Days to plan around; Build your plan. Ends with the address and “Free. Nothing leaves your browser. Not an official UNA-USA product.” No sound, 22 seconds.</p></details>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
   <div class="quote-block" role="blockquote">
     <p>"The needs of the many" is a starting point. I build for the ones the system forgot to count.</p>
   </div>
