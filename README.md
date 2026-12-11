@@ -4,7 +4,7 @@ The home page for Nico Meyering's civic tech portfolio: free, open-source tools 
 
 🌐 **Live site:** https://meyeringn.github.io/
 
-[![Accessibility check](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml/badge.svg)](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml)
+[![Accessibility check](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml/badge.svg)](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/meyeringn/meyeringn.github.io/badge)](https://scorecard.dev/viewer/?uri=github.com/meyeringn/meyeringn.github.io)
 
 ## What's here
 
