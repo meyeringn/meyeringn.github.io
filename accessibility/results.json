@@ -1,17 +1,17 @@
 {
-  "checked_utc": "2026-12-11T11:47:40Z",
+  "checked_utc": "2026-12-11T12:09:30Z",
   "standard": "WCAG 2.0, 2.1 and 2.2, levels A and AA (axe-core automated rules)",
   "widths": [
     375,
     1280
   ],
-  "passed": 19,
-  "pages": 19,
+  "passed": 20,
+  "pages": 20,
   "history": [
     {
       "date": "2026-12-11",
-      "passed": 19,
-      "pages": 19
+      "passed": 20,
+      "pages": 20
     }
   ],
   "results": [
@@ -28,6 +28,20 @@
       "repo": "meyeringn.github.io",
       "name": "Portfolio home page",
       "known_issues": "https://github.com/meyeringn/meyeringn.github.io/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/accessibility/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Accessibility Report Card · Nico Meyering",
+      "repo": "accessibility",
+      "name": "This report card",
+      "known_issues": null
     },
     {
       "url": "https://meyeringn.github.io/ballotgap-phl/",
