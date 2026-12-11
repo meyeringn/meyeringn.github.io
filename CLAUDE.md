@@ -9,7 +9,7 @@ Nico Meyering's portfolio home page: one `index.html` that links to each live ci
 4. Add or remove its demo clip in the "See Them in Action" section: the MP4 and a 540x960 poster go in `media/demos/`, with a written description of what the clip shows (the clips have no sound). Videos never autoplay.
 
 ## Check your work
-- `node .github/a11y-check.mjs` runs axe-core against every URL in `a11y-urls.json` (needs network and `npm install --no-save playwright@1 @axe-core/playwright@4`). The `accessibility-check` workflow runs it every Monday and on each push to `main`.
+- `node .github/a11y-check.mjs` runs axe-core (WCAG 2.0, 2.1, 2.2 A and AA) at 375px and 1280px against every URL in `a11y-urls.json` (needs network and `npm install --no-save playwright@1 @axe-core/playwright@4`). It applies each tool repo's reviewed exceptions from its `.github/a11y/pages.json`. The `accessibility-check` workflow runs it on each push to `main`, and every Monday with `--report`, which rewrites the public report card (`accessibility/index.html` between the `report:` markers, and `accessibility/results.json`) and commits it. Don't hand-edit inside the markers.
 - Preview: `python3 -m http.server 8000`, then open http://localhost:8000 at 375px and 1280px.
 
 ## Rules

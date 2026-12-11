@@ -1,0 +1,291 @@
+{
+  "checked_utc": "2026-12-11T11:47:40Z",
+  "standard": "WCAG 2.0, 2.1 and 2.2, levels A and AA (axe-core automated rules)",
+  "widths": [
+    375,
+    1280
+  ],
+  "passed": 19,
+  "pages": 19,
+  "history": [
+    {
+      "date": "2026-12-11",
+      "passed": 19,
+      "pages": 19
+    }
+  ],
+  "results": [
+    {
+      "url": "https://meyeringn.github.io/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Nico Meyering — Civic Tech Builder",
+      "repo": "meyeringn.github.io",
+      "name": "Portfolio home page",
+      "known_issues": "https://github.com/meyeringn/meyeringn.github.io/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/ballotgap-phl/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [
+        {
+          "rule": "target-size",
+          "selector": ".leaflet-marker-icon",
+          "why": "Map markers are 24px but can overlap where polling places sit close together. WCAG 2.5.8's equivalent-control exception applies: the Map & places list offers every polling place with the same details, and each list entry meets the target size."
+        }
+      ],
+      "title": "BallotGap PHL 5.6 | Accessible voting in Philadelphia",
+      "repo": "ballotgap-phl",
+      "name": "BallotGap PHL",
+      "known_issues": "https://github.com/meyeringn/ballotgap-phl/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/canopy-watch/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "CanopyWatch — Urban Tree Equity Mapper",
+      "repo": "canopy-watch",
+      "name": "CanopyWatch",
+      "known_issues": "https://github.com/meyeringn/canopy-watch/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/floodrisk-philly/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "FloodRisk Philly",
+      "repo": "floodrisk-philly",
+      "name": "FloodRisk Philly",
+      "known_issues": "https://github.com/meyeringn/floodrisk-philly/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/climate-refuge-philly/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Climate Refuge Philly",
+      "repo": "climate-refuge-philly",
+      "name": "ClimateRefuge Philly",
+      "known_issues": "https://github.com/meyeringn/climate-refuge-philly/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/plainspeak-policy-explainer/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "PlainSpeak Policy Explainer",
+      "repo": "plainspeak-policy-explainer",
+      "name": "PlainSpeak Policy Explainer",
+      "known_issues": "https://github.com/meyeringn/plainspeak-policy-explainer/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/transit-carbon-calculator/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Transit Carbon Calculator | How much carbon does my ride save?",
+      "repo": "transit-carbon-calculator",
+      "name": "Transit Carbon Calculator",
+      "known_issues": "https://github.com/meyeringn/transit-carbon-calculator/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/open-door-index/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Open Door Index: Can every Philadelphian get in the room?",
+      "repo": "open-door-index",
+      "name": "Open Door Index",
+      "known_issues": "https://github.com/meyeringn/open-door-index/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/gateway-atlas/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Gateway Atlas: Philadelphia's sister cities, painted",
+      "repo": "gateway-atlas",
+      "name": "Gateway Atlas",
+      "known_issues": "https://github.com/meyeringn/gateway-atlas/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/chapter-compass/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Chapter Compass: plan your UNA chapter's year",
+      "repo": "chapter-compass",
+      "name": "Chapter Compass",
+      "known_issues": "https://github.com/meyeringn/chapter-compass/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/philly-climate-story/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Philly Climate Story: How heat, flood and transit land on your block",
+      "repo": "philly-climate-story",
+      "name": "Philly Climate Story",
+      "known_issues": "https://github.com/meyeringn/philly-climate-story/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/climate-civic-advisor/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Climate Civic Action Advisor — Philadelphia",
+      "repo": "climate-civic-advisor",
+      "name": "Climate Civic Advisor",
+      "known_issues": "https://github.com/meyeringn/climate-civic-advisor/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/sim-philly-2000/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "SimPhilly 2000 | Philadelphia Municipal Budget Game",
+      "repo": "sim-philly-2000",
+      "name": "SimPhilly 2000",
+      "known_issues": "https://github.com/meyeringn/sim-philly-2000/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/vitalgrid/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "VitalGrid — When the grid fails, who loses life support?",
+      "repo": "vitalgrid",
+      "name": "VitalGrid",
+      "known_issues": "https://github.com/meyeringn/vitalgrid/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/philly-2050-scoreboard/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Philly 2050 Scoreboard: Climate goals that work for everyone",
+      "repo": "philly-2050-scoreboard",
+      "name": "Philly 2050 Scoreboard",
+      "known_issues": "https://github.com/meyeringn/philly-2050-scoreboard/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/ballot-route-PA/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Ballot Route PA: plan your route to the ballot",
+      "repo": "ballot-route-PA",
+      "name": "Ballot Route PA",
+      "known_issues": "https://github.com/meyeringn/ballot-route-PA/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/climate-burden-index/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Climate Burden Index",
+      "repo": "climate-burden-index",
+      "name": "Climate Burden Index",
+      "known_issues": "https://github.com/meyeringn/climate-burden-index/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/uplift-transit/elevator-watch/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Elevator Watch: SEPTA elevator outages",
+      "repo": "uplift-transit",
+      "name": "Elevator Watch",
+      "known_issues": null
+    },
+    {
+      "url": "https://meyeringn.github.io/dcvi/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "What a general climate index misses · DCVI Philadelphia",
+      "repo": "dcvi",
+      "name": "What a General Climate Index Misses",
+      "known_issues": "https://github.com/meyeringn/dcvi/blob/main/ACCESSIBILITY.md"
+    }
+  ]
+}
