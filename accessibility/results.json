@@ -1,17 +1,22 @@
 {
-  "checked_utc": "2026-12-11T12:09:30Z",
+  "checked_utc": "2026-12-15T10:52:42Z",
   "standard": "WCAG 2.0, 2.1 and 2.2, levels A and AA (axe-core automated rules)",
   "widths": [
     375,
     1280
   ],
-  "passed": 20,
-  "pages": 20,
+  "passed": 24,
+  "pages": 24,
   "history": [
     {
       "date": "2026-12-11",
       "passed": 20,
       "pages": 20
+    },
+    {
+      "date": "2026-12-15",
+      "passed": 24,
+      "pages": 24
     }
   ],
   "results": [
@@ -58,7 +63,7 @@
           "why": "Map markers are 24px but can overlap where polling places sit close together. WCAG 2.5.8's equivalent-control exception applies: the Map & places list offers every polling place with the same details, and each list entry meets the target size."
         }
       ],
-      "title": "BallotGap PHL 5.6 | Accessible voting in Philadelphia",
+      "title": "BallotGap PHL 5.7 | Accessible voting in Philadelphia",
       "repo": "ballotgap-phl",
       "name": "BallotGap PHL",
       "known_issues": "https://github.com/meyeringn/ballotgap-phl/blob/main/ACCESSIBILITY.md"
@@ -300,6 +305,62 @@
       "repo": "dcvi",
       "name": "What a General Climate Index Misses",
       "known_issues": "https://github.com/meyeringn/dcvi/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/philly-civic-data/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Philly Civic Data Commons",
+      "repo": "philly-civic-data",
+      "name": "Philly Civic Data Commons",
+      "known_issues": "https://github.com/meyeringn/philly-civic-data/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/who-fixes-this/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Who Fixes This? Accessibility barriers in Philadelphia, and who's responsible",
+      "repo": "who-fixes-this",
+      "name": "Who Fixes This?",
+      "known_issues": "https://github.com/meyeringn/who-fixes-this/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/follow-the-ramp-money/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Follow the Ramp Money: Philadelphia's accessibility promises, with receipts",
+      "repo": "follow-the-ramp-money",
+      "name": "Follow the Ramp Money",
+      "known_issues": "https://github.com/meyeringn/follow-the-ramp-money/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/step-free-PA/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Step-Free PA: Can you tell before you ride?",
+      "repo": "step-free-PA",
+      "name": "Step-Free PA",
+      "known_issues": "https://github.com/meyeringn/step-free-PA/blob/main/ACCESSIBILITY.md"
     }
   ]
 }
