@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-15T10:52:42Z",
+  "checked_utc": "2026-12-21T21:44:09Z",
   "standard": "WCAG 2.0, 2.1 and 2.2, levels A and AA (axe-core automated rules)",
   "widths": [
     375,
@@ -15,6 +15,11 @@
     },
     {
       "date": "2026-12-15",
+      "passed": 24,
+      "pages": 24
+    },
+    {
+      "date": "2026-12-21",
       "passed": 24,
       "pages": 24
     }
