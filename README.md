@@ -10,9 +10,9 @@ The home page for Nico Meyering's civic tech portfolio: free, open-source tools 
 
 One page (`index.html`) that links to every live tool, grouped by track:
 
-- **Machine Learning for Equity:** SustAInable (heat illness risk) and UpLift (transit elevator failures)
-- **Vibe Coding for Climate Justice:** Transit Carbon Calculator, CanopyWatch, FloodRisk Philly, ClimateRefuge Philly, Philly Climate Story, Climate Civic Advisor, VitalGrid
-- **Democracy & Access:** BallotGap PHL, Open Door Index, Gateway Atlas, PlainSpeak, SimPhilly 2000, Chapter Compass
+- **Machine Learning for Equity:** UpLift (transit elevator failures)
+- **Vibe Coding for Climate Justice:** Transit Carbon Calculator, FloodRisk Philly, ClimateRefuge Philly, Philly Climate Story, VitalGrid
+- **Democracy & Access:** BallotGap PHL, Open Door Index, Gateway Atlas, SimPhilly 2000, Chapter Compass
 
 ## Accessibility
 
