@@ -1,12 +1,12 @@
 {
-  "checked_utc": "2026-12-21T21:44:09Z",
+  "checked_utc": "2026-12-28T23:25:40Z",
   "standard": "WCAG 2.0, 2.1 and 2.2, levels A and AA (axe-core automated rules)",
   "widths": [
     375,
     1280
   ],
-  "passed": 24,
-  "pages": 24,
+  "passed": 23,
+  "pages": 23,
   "history": [
     {
       "date": "2026-12-11",
@@ -22,6 +22,11 @@
       "date": "2026-12-21",
       "passed": 24,
       "pages": 24
+    },
+    {
+      "date": "2026-12-28",
+      "passed": 23,
+      "pages": 23
     }
   ],
   "results": [
@@ -74,20 +79,6 @@
       "known_issues": "https://github.com/meyeringn/ballotgap-phl/blob/main/ACCESSIBILITY.md"
     },
     {
-      "url": "https://meyeringn.github.io/canopy-watch/",
-      "widths": {
-        "375": 0,
-        "1280": 0
-      },
-      "issues": 0,
-      "rules": {},
-      "allowed": [],
-      "title": "CanopyWatch — Urban Tree Equity Mapper",
-      "repo": "canopy-watch",
-      "name": "CanopyWatch",
-      "known_issues": "https://github.com/meyeringn/canopy-watch/blob/main/ACCESSIBILITY.md"
-    },
-    {
       "url": "https://meyeringn.github.io/floodrisk-philly/",
       "widths": {
         "375": 0,
@@ -114,20 +105,6 @@
       "repo": "climate-refuge-philly",
       "name": "ClimateRefuge Philly",
       "known_issues": "https://github.com/meyeringn/climate-refuge-philly/blob/main/ACCESSIBILITY.md"
-    },
-    {
-      "url": "https://meyeringn.github.io/plainspeak-policy-explainer/",
-      "widths": {
-        "375": 0,
-        "1280": 0
-      },
-      "issues": 0,
-      "rules": {},
-      "allowed": [],
-      "title": "PlainSpeak Policy Explainer",
-      "repo": "plainspeak-policy-explainer",
-      "name": "PlainSpeak Policy Explainer",
-      "known_issues": "https://github.com/meyeringn/plainspeak-policy-explainer/blob/main/ACCESSIBILITY.md"
     },
     {
       "url": "https://meyeringn.github.io/transit-carbon-calculator/",
@@ -200,20 +177,6 @@
       "known_issues": "https://github.com/meyeringn/philly-climate-story/blob/main/ACCESSIBILITY.md"
     },
     {
-      "url": "https://meyeringn.github.io/climate-civic-advisor/",
-      "widths": {
-        "375": 0,
-        "1280": 0
-      },
-      "issues": 0,
-      "rules": {},
-      "allowed": [],
-      "title": "Climate Civic Action Advisor — Philadelphia",
-      "repo": "climate-civic-advisor",
-      "name": "Climate Civic Advisor",
-      "known_issues": "https://github.com/meyeringn/climate-civic-advisor/blob/main/ACCESSIBILITY.md"
-    },
-    {
       "url": "https://meyeringn.github.io/sim-philly-2000/",
       "widths": {
         "375": 0,
@@ -270,20 +233,6 @@
       "known_issues": "https://github.com/meyeringn/ballot-route-PA/blob/main/ACCESSIBILITY.md"
     },
     {
-      "url": "https://meyeringn.github.io/climate-burden-index/",
-      "widths": {
-        "375": 0,
-        "1280": 0
-      },
-      "issues": 0,
-      "rules": {},
-      "allowed": [],
-      "title": "Climate Burden Index",
-      "repo": "climate-burden-index",
-      "name": "Climate Burden Index",
-      "known_issues": "https://github.com/meyeringn/climate-burden-index/blob/main/ACCESSIBILITY.md"
-    },
-    {
       "url": "https://meyeringn.github.io/uplift-transit/elevator-watch/",
       "widths": {
         "375": 0,
@@ -309,6 +258,20 @@
       "title": "What a general climate index misses · DCVI Philadelphia",
       "repo": "dcvi",
       "name": "What a General Climate Index Misses",
+      "known_issues": "https://github.com/meyeringn/dcvi/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/dcvi/burden/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Climate Burden Index",
+      "repo": "dcvi",
+      "name": "Climate Burden Index",
       "known_issues": "https://github.com/meyeringn/dcvi/blob/main/ACCESSIBILITY.md"
     },
     {
@@ -340,6 +303,20 @@
       "known_issues": "https://github.com/meyeringn/who-fixes-this/blob/main/ACCESSIBILITY.md"
     },
     {
+      "url": "https://meyeringn.github.io/who-fixes-this/climate/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Climate Civic Action Advisor — Philadelphia",
+      "repo": "who-fixes-this",
+      "name": "Climate Civic Action Advisor — Philadelphia",
+      "known_issues": "https://github.com/meyeringn/who-fixes-this/blob/main/ACCESSIBILITY.md"
+    },
+    {
       "url": "https://meyeringn.github.io/follow-the-ramp-money/",
       "widths": {
         "375": 0,
@@ -366,6 +343,20 @@
       "repo": "step-free-PA",
       "name": "Step-Free PA",
       "known_issues": "https://github.com/meyeringn/step-free-PA/blob/main/ACCESSIBILITY.md"
+    },
+    {
+      "url": "https://meyeringn.github.io/still-waiting/",
+      "widths": {
+        "375": 0,
+        "1280": 0
+      },
+      "issues": 0,
+      "rules": {},
+      "allowed": [],
+      "title": "Still Waiting: Pennsylvania disability bills that keep coming back",
+      "repo": "still-waiting",
+      "name": "Still Waiting",
+      "known_issues": "https://github.com/meyeringn/still-waiting/blob/main/ACCESSIBILITY.md"
     }
   ]
 }
